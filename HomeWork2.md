@@ -163,4 +163,4 @@ f = (x' * y) + (x' * z)
 
 ### 4.3 Схема!
 
-![alt text](image-2.png)
+(image-png)
